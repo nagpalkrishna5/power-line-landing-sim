@@ -9,7 +9,7 @@ When the swing is fast and the camera is late. At 200 ms of delay, a slow 8 seco
 
 ## Try it yourself
 
-Download the repo (Code, then Download ZIP) and open `index.html`. Nothing to install.
+**Live page:** https://nagpalkrishna5.github.io/power-line-landing-sim/
 
 ![The full page](page.png)
 
